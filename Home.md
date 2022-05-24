@@ -11,7 +11,7 @@ Construction Zone: >
 Link to FrameOut
 
 Link to RPit
-
+[Link to RPit](https://github.com/xibrah/Golem-frameout/wiki/RPit)
 
 //
 
