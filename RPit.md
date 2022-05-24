@@ -4,7 +4,13 @@ Resources go here.
 
 Here are some now:
 
-1
+1 to start the robot open two terminal windows:
+
+the first to run roscore
+
+the second to run:
+
+rosrun rosserial_python serial_node.py /dev/ttyACM1
 
 2
 
